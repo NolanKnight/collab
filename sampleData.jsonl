@@ -1,3 +1,8 @@
-{"text": "Buy groceries", "isCompleted": true}
-{"text": "Go for a swim", "isCompleted": true}
-{"text": "Integrate Convex", "isCompleted": false}
+{"name": "English 9", "creator": "Dr. Bob"}
+{"name": "English 10", "creator": "Dr. Bob"}
+{"name": "English 11", "creator": "Dr. Bob"}
+{"name": "English 12", "creator": "Dr. Bob"}
+{"name": "Algebra I", "creator": "Dr. Alice"}
+{"name": "Algebra II", "creator": "Dr. Alice"}
+{"name": "Geometry", "creator": "Dr. Alice"}
+{"name": "Pre-Calculus", "creator": "Dr. Alice"}

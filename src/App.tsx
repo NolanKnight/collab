@@ -1,13 +1,30 @@
-import { useQuery } from "convex/react";
-import { api } from "../convex/_generated/api";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+} from "react-router-dom";
+import Layout from "./components/layout";
+import Home from "./pages/home";
+import Catalog from "./pages/catalog";
+import About from "./pages/about";
+import SignUp from "./pages/signUp";
+import Solutions from "./pages/solutions";
 
-function App() {
-  const tasks = useQuery(api.tasks.get);
+export default function App() {
   return (
-    <div className="App">
-      {tasks?.map(({ _id, text }) => <div key={_id} className="text-blue-700">{text}</div>)}
-    </div>
+    <BrowserRouter>
+      <Layout>
+        <Routes>
+          <Route
+            path="/"
+            element={<Home />}
+          />
+					<Route path="/catalog" element={<Catalog />} />
+					<Route path="/about" element={<About />} />
+					<Route path="/signup" element={<SignUp />} />
+					<Route path="/solutions" element={<Solutions />} />
+        </Routes>
+      </Layout>
+    </BrowserRouter>
   );
 }
-
-export default App;
