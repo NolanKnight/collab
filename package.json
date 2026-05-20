@@ -4,10 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "viteDev": "vite",
+		"convexDev": "convex dev",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+		"deploy": "convex deploy --cmd \"npm run build\""
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.0",
