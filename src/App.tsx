@@ -21,7 +21,7 @@ export default function App() {
           />
 					<Route path="/catalog" element={<Catalog />} />
 					<Route path="/about" element={<About />} />
-					<Route path="/signup" element={<SignUp />} />
+					<Route path="/sign-up" element={<SignUp />} />
 					<Route path="/solutions" element={<Solutions />} />
         </Routes>
       </Layout>
