@@ -1,6 +1,14 @@
 import NavButton from "./navButton";
+import { useConvexAuth } from "@convex-dev/auth/react";
+import { api } from "../../convex/_generated/api";
+import { useQuery } from "convex/react";
 
 export default function NavBar() {
+	const { isAuthenticated } = useConvexAuth();
+	const user = useQuery(api.users.current);
+
+	console.log("user", user);
+
 	return (
 		<div className="w-full h-[17vh] grid grid-cols-6 place-items-center text-white bg-green-700">
 			<NavButton text="Collab" link="/" className="font-bold leading-10 text-4xl col-span-2" />
@@ -8,7 +16,8 @@ export default function NavBar() {
 				<NavButton text="Catalog" link="/catalog" />
 				<NavButton text="Solutions" link="/solutions" />
 				<NavButton text="About" link="/about" />
-				<NavButton text="Sign Up" link="/sign-up" />
+				{isAuthenticated ? <NavButton text="Profile" link="/profile" /> :
+				<NavButton text="Sign In" link="/sign-in" />}
 			</div>
 		</div>
 	);

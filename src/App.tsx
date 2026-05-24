@@ -7,8 +7,9 @@ import Layout from "./components/layout";
 import Home from "./pages/home";
 import Catalog from "./pages/catalog";
 import About from "./pages/about";
-import SignUp from "./pages/signUp";
+import SignIn from "./pages/signIn";
 import Solutions from "./pages/solutions";
+import Profile from "./pages/profile";
 
 export default function App() {
   return (
@@ -21,8 +22,9 @@ export default function App() {
           />
 					<Route path="/catalog" element={<Catalog />} />
 					<Route path="/about" element={<About />} />
-					<Route path="/sign-up" element={<SignUp />} />
+					<Route path="/sign-in" element={<SignIn />} />
 					<Route path="/solutions" element={<Solutions />} />
+					<Route path="/profile" element={<Profile />} />
         </Routes>
       </Layout>
     </BrowserRouter>
